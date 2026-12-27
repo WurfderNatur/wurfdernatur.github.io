@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&display=swap");
+/* 내 색: --tint는 맨 위 자리, --main은 글자와 링크 */
+:root{color-scheme:light;
+--tint:#ececec;
+--main:#2f3133;
+--ink:#1b1d1c;
+--soft:#5f6462}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:640px;padding:0 20px 80px;background:#fff;color:var(--ink);font:17px/1.8 "IBM Plex Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--main);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--main);outline-offset:3px}
+h1,h2{line-height:1.4;margin:0;font-weight:600}
+p{margin:0 0 1.3em}
+
+/* 맨 위 색 자리: 좌우 끝까지 */
+header{background:var(--tint);box-shadow:0 0 0 100vmax var(--tint);clip-path:inset(0 -100vmax)}
+
+/* 첫 화면 */
+.home header{padding:32px 0 28px}
+.home h1{font-size:28px;margin-bottom:4px;color:var(--main)}
+.home header p{margin:0}
+.home h2{font-size:20px}
+.home article{margin-top:44px}
+.home article p{margin:6px 0 0}
+.home article .date{color:var(--soft);font-size:15px;margin:2px 0 0}
+.home .about{margin-top:64px;padding-top:20px;border-top:1px solid #cfcfcf;font-size:15px}
+
+/* 글 */
+.post .top{padding:12px 0;margin-bottom:48px}
+.post .top a{text-decoration:none;font-weight:600}
+.post h1{font-size:28px;margin-bottom:6px}
+.post h2{font-size:18px;margin:2em 0 .4em}
+.post .meta{color:var(--soft);font-size:15px;margin-bottom:36px}
+.post blockquote{margin:1.8em 0;padding-left:18px;border-left:3px solid var(--main)}
+.back{display:inline-block;margin-top:28px;padding:8px 0}
